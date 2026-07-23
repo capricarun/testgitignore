@@ -9,4 +9,4 @@ node_modules/
 .DS_Store 
 
 # Ignore all log files 
-*.log
+*.log# Ignore system log files
